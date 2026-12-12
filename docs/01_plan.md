@@ -1,7 +1,5 @@
 # Project Plan: StudyCLI
 
-# Project Plan: StudyCLI
-
 ## Problem and Users
 
 Mahasiswa sering lupa tenggat tugas, jadwal kuis, atau progres mata kuliah di tengah kesibukan kuliah dan kegiatan kampus.
