@@ -2,12 +2,12 @@
 
 ## Problem and Users
 
-Mahasiswa sering lupa tenggat tugas, jadwal kuis, atau progres mata kuliah di tengah kesibukan kuliah dan kegiatan kampus.
+Mahasiswa sering lupa tenggat tugas, jadwal kuis, atau progres mata kuliah karena kesibukan kuliah dan kegiatan kampus.
 Pengguna utama aplikasi ini adalah mahasiswa yang ingin mencatat dan memantau tugas belajar, jadwal kuis, serta progres mata kuliah lewat terminal (CLI).
 
 ## SDLC Method
 
-Waterfall. Fitur-fitur utamanya sudah cukup jelas sejak awal dan cakupan aplikasinya terukur untuk dikerjakan dalam waktu dua minggu.
+Waterfall, karena fitur-fitur utamanya sudah cukup jelas sejak awal dan cakupan aplikasinya terukur untuk dikerjakan dalam waktu dua minggu.
 
 ## Members and Tasks
 
