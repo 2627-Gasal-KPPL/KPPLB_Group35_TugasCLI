@@ -1,3 +1,25 @@
 # StudyCLI
 
-Aplikasi CLI untuk melacak tugas belajar dan tenggat waktu.
+Aplikasi CLI untuk melacak tugas belajar, kuis, progres, dan tenggat waktu.
+
+## Members
+
+- Sayyidah Fatimah Azzahrah Rakhmatullah (NRP: 5025251223)
+- Muhammad Aqilah Ariyanto (NRP: 5025251203)
+
+## How to Run
+
+Pastikan Python 3.10+ sudah terpasang, lalu jalankan:
+
+python src/studycli.py
+
+## Example
+
+StudyCLI siap digunakan. Ketik 'help' untuk melihat daftar perintah.
+studycli> add task | Kerjakan laporan | KPPLB | 2026-12-15
+Item 1 berhasil ditambahkan.
+studycli> list
+
+1. [task] Kerjakan laporan | KPPLB | 2026-12-15 | Belum selesai
+   studycli> exit
+   Perubahan disimpan. Sampai jumpa!
