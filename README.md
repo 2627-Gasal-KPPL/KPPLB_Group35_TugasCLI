@@ -15,11 +15,6 @@ python src/studycli.py
 
 ## Example
 
-StudyCLI siap digunakan. Ketik 'help' untuk melihat daftar perintah.
-studycli> add task | Kerjakan laporan | KPPLB | 2026-12-15
-Item 1 berhasil ditambahkan.
-studycli> list
+StudyCLI siap digunakan. Ketik 'help' untuk melihat daftar perintah.<br>studycli> add task | Kerjakan laporan | KPPLB | 2026-12-15<br>Item 1 berhasil ditambahkan.<br>studycli> list
 
-1. [task] Kerjakan laporan | KPPLB | 2026-12-15 | Belum selesai
-   studycli> exit
-   Perubahan disimpan. Sampai jumpa!
+1. [task] Kerjakan laporan | KPPLB | 2026-12-15 | Belum selesai<br>studycli> exit<br>Perubahan disimpan. Sampai jumpa!
