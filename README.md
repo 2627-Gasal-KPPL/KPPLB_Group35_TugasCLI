@@ -5,7 +5,7 @@ Aplikasi CLI untuk melacak tugas belajar, kuis, progres, dan tenggat waktu.
 ## Members
 
 - Sayyidah Fatimah Azzahrah Rakhmatullah (NRP: 5025251223)
-- Muhammad Aqilah Ariyanto (NRP: 5025251203)
+- Muhammad Aqilah Arianto (NRP: 5025251203)
 
 
 ## Features & Commands

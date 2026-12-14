@@ -14,7 +14,7 @@ Waterfall, karena fitur-fitur utamanya sudah cukup jelas sejak awal dan cakupan 
 | Member                                                   | Tasks                                                                        |
 | -------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | Sayyidah Fatimah Azzahrah Rakhmatullah (NRP: 5025251223) | Plan, requirements, use case, bagian fitur CLI, testing                      |
-| Muhammad Aqilah Ariyanto (NRP: 5025251203)               | Plan, use case diagram, design, bagian fitur CLI & penyimpanan data, testing |
+| Muhammad Aqilah Arianto (NRP: 5025251203)               | Plan, use case diagram, design, bagian fitur CLI & penyimpanan data, testing |
 
 ## Schedule
 
