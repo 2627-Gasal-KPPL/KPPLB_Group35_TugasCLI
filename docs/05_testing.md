@@ -21,4 +21,4 @@
 
 ## Summary
 
-14 test cases covering requirements R1–R6, including invalid inputs and edge cases. All 14 test cases pass with no unhandled crashes.
+14 test case yang mencakup persyaratan R1–R6, termasuk masukan yang tidak valid dan kasus batas. Ke-14 test case tersebut berhasil dilalui tanpa terjadi kegagalan sistem yang tidak teratasi.

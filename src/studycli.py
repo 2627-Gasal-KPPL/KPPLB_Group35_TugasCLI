@@ -8,18 +8,29 @@ VALID_TYPES = {"task", "quiz", "progress"}
 def load_items():
     if not DATA_FILE.exists():
         return []
-    with DATA_FILE.open("r", encoding="utf-8") as f:
-        return json.load(f)
+    try:
+        with DATA_FILE.open("r", encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            print("Format file data tidak valid. Memulai dengan daftar kosong.")
+            return []
+        return data
+    except (json.JSONDecodeError, OSError):
+        print("File data rusak atau tidak dapat dibaca. Memulai dengan daftar kosong.")
+        return []
 
 
 def save_items(items):
-    with DATA_FILE.open("w", encoding="utf-8") as f:
-        json.dump(items, f, indent=2, ensure_ascii=False)
+    try:
+        with DATA_FILE.open("w", encoding="utf-8") as f:
+            json.dump(items, f, indent=2, ensure_ascii=False)
+    except OSError:
+        print("Gagal menyimpan data ke file.")
 
 
 def add_item(items, raw_args):
     parts = [p.strip() for p in raw_args.split("|")]
-    if len(parts) < 4:
+    if len(parts) != 4:
         print("Masukkan tenggat atau jadwal yang valid.")
         return
 
